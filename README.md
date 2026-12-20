@@ -1,16 +1,21 @@
-## Hi there 👋
+# Renjith R
 
-<!--
-**madeby-rnj/madeby-rnj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![Full-stack development, art direction and creative coding](https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&size=19&pause=1200&color=12887A&width=470&height=42&vCenter=true&lines=Full-stack+development%3BArt+direction+and+creative+coding%3BBased+in+Kerala%2C+India)
 
-Here are some ideas to get you started:
+I’m a computer science and engineering student in Kerala, India. I build web apps and interactive experiments with **JavaScript, TypeScript, React, and Node.js**. My projects span browser-based video tools, creative interfaces, and computer vision.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Portfolio](https://renjith.me/) · [LinkedIn](https://www.linkedin.com/in/renjith-r-52bb3b254/) · [YouTube](https://www.youtube.com/@RenjithNooranad)
+
+## Selected projects
+
+| Project | What it does |
+| --- | --- |
+| [PeepShow](https://github.com/madeby-rnj/peepshow) | Tracks gaze in the browser and adds overlays to video and webcam footage. |
+| [Prompt Veno](https://github.com/madeby-rnj/prompt-veno) | A prompt collection for image and video creators. |
+| [Neon Perfect Circle](https://github.com/madeby-rnj/neon-perfect-circle) | An interactive circle-drawing experiment. |
+| [HireSmart AI](https://github.com/madeby-rnj/Hire-Smart-Ai) | A career prep app for resumes, cover letters, and interview practice. |
+| [Currency Vision](https://github.com/madeby-rnj/currencyvision_yolov8n) | A Python project for currency detection using YOLOv8. |
+
+## Elsewhere
+
+[Instagram](https://www.instagram.com/renjith_nooranad_/) · [X](https://x.com/rnrd_dev) · [ORCID](https://orcid.org/0009-0004-4965-9225)
